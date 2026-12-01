@@ -2,5 +2,12 @@
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
     "extends": [
         "local>KodyPay/kp-renovate"
+    ],
+    "packageRules": [
+        {
+            "description": "Not shipped: the root composer.json is not in the release zips (they hold only the generated code), and samples/php7 targets PHP 7.4 (end of life). Renovate tracks the GitHub Actions and samples/php8, whose ecom-server is published as a Docker image.",
+            "matchFileNames": ["composer.json", "samples/php7/**"],
+            "enabled": false
+        }
     ]
 }

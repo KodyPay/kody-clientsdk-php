@@ -1,0 +1,8 @@
+{
+    "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+    "description": "Not shipped, so ignored: the root composer.json is not in the release zips (they hold only the generated code), and samples/php7 targets PHP 7.4 (end of life). Renovate tracks the GitHub Actions and samples/php8 (the ecom-server image is published only from the docker branch).",
+    "extends": [
+        "local>KodyPay/kp-renovate"
+    ],
+    "ignorePaths": ["**/node_modules/**", "**/bower_components/**", "**/vendor/**", "**/examples/**", "**/__tests__/**", "**/test/**", "**/tests/**", "**/__fixtures__/**", "composer.json", "samples/php7/**"]
+}

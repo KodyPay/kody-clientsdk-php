@@ -1,0 +1,10 @@
+# Generator versions (protoc 27.1 PHP, grpc_php_plugin 1.64.2): the only place
+# to change them. The zips ship the generated code only; the runtime
+# (google/protobuf, grpc/grpc) is installed by the user.
+version: v2
+clean: true
+plugins:
+  - remote: buf.build/protocolbuffers/php:v27.1
+    out: gen/php
+  - remote: buf.build/grpc/php:v1.64.2
+    out: gen/php

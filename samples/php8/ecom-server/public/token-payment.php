@@ -417,7 +417,6 @@ $request->setTokenReference('token-ref-' . uniqid());
 $request->setIdempotencyUuid(uniqid('', true)); // or use: bin2hex(random_bytes(16))
 $request->setPayerEmailAddress('customer@example.com');
 $request->setPayerPhoneNumber('+1234567890');
-$request->setPayerStatement('Card Setup');
 $request->setMetadata('{"customer_name": "John Doe"}');
 
 // Step 5: Call CreateCardToken() method and wait for response
@@ -483,7 +482,6 @@ public class CreateCardTokenExample {
             .setIdempotencyUuid(UUID.randomUUID().toString())
             .setPayerEmailAddress("customer@example.com")
             .setPayerPhoneNumber("+1234567890")
-            .setPayerStatement("Card Setup")
             .setMetadata("{\"customer_name\": \"John Doe\"}")
             .build();
 
@@ -538,7 +536,6 @@ def create_card_token():
         idempotency_uuid=str(uuid.uuid4()),
         payer_email_address="customer@example.com",
         payer_phone_number="+1234567890",
-        payer_statement="Card Setup",
         metadata='{"customer_name": "John Doe"}'
     )
 
@@ -602,7 +599,6 @@ class Program
             IdempotencyUuid = Guid.NewGuid().ToString(),
             PayerEmailAddress = "customer@example.com",
             PayerPhoneNumber = "+1234567890",
-            PayerStatement = "Card Setup",
             Metadata = "{\"customer_name\": \"John Doe\"}"
         };
 

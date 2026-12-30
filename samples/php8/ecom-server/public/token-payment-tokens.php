@@ -1262,7 +1262,6 @@ $request->setPaymentReference('payment_' . time());
 
 // Optional fields
 $request->setOrderId('order-123');
-$request->setPayerStatement('My Store Purchase');
 
 // Step 4: Call PayWithCardToken() method and wait for response
 list($response, $status) = $client->PayWithCardToken($request, $metadata)->wait();
@@ -1335,7 +1334,6 @@ public class PayWithCardTokenExample {
             .setCurrency("GBP")
             .setPaymentReference("payment_" + System.currentTimeMillis())
             .setOrderId("order-123") // Optional
-            .setPayerStatement("My Store Purchase") // Optional
             .build();
 
         // Step 4: Call PayWithCardToken() method and get response
@@ -1398,7 +1396,6 @@ def pay_with_card_token():
         currency="GBP",
         payment_reference=f"payment_{int(time.time())}",
         order_id="order-123",  # Optional
-        payer_statement="My Store Purchase"  # Optional
     )
 
     # Step 4: Call PayWithCardToken() method and get response
@@ -1467,7 +1464,6 @@ class Program
             Currency = "GBP",
             PaymentReference = $"payment_{DateTimeOffset.UtcNow.ToUnixTimeSeconds()}",
             OrderId = "order-123", // Optional
-            PayerStatement = "My Store Purchase" // Optional
         };
 
         // Step 5: Call PayWithCardToken() method and get response

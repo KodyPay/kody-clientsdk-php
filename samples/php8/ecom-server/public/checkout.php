@@ -338,7 +338,6 @@ $request->setReturnUrl('https://your-domain.com/return');
 // Step 4: Optional fields
 $request->setPayerEmailAddress('customer@example.com');
 $request->setPayerIpAddress($_SERVER['REMOTE_ADDR']);
-$request->setPayerLocale('en_GB');
 
 // Step 5: Call InitiatePayment() method and wait for response
 list($response, $status) = $client->InitiatePayment($request, $metadata)->wait();
@@ -401,7 +400,6 @@ public class InitiatePaymentExample {
             .setOrderId("order-" + System.currentTimeMillis())
             .setReturnUrl("https://your-domain.com/return")
             .setPayerEmailAddress("customer@example.com")
-            .setPayerLocale("en_GB")
             .build();
 
         // Step 4: Call InitiatePayment() method and get response
@@ -453,8 +451,7 @@ def initiate_payment():
         currency="GBP",
         order_id=f"order-{int(time.time())}",
         return_url="https://your-domain.com/return",
-        payer_email_address="customer@example.com",
-        payer_locale="en_GB"
+        payer_email_address="customer@example.com"
     )
 
     # Step 4: Call InitiatePayment() method and get response
@@ -514,8 +511,7 @@ class Program
             Currency = "GBP",
             OrderId = $"order-{DateTimeOffset.UtcNow.ToUnixTimeSeconds()}",
             ReturnUrl = "https://your-domain.com/return",
-            PayerEmailAddress = "customer@example.com",
-            PayerLocale = "en_GB"
+            PayerEmailAddress = "customer@example.com"
         };
 
         // Step 5: Call InitiatePayment() method and get response

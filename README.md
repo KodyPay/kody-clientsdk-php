@@ -20,8 +20,6 @@ Available languages:
 
 The advantages of using the Kody Client library instead of a REST API are:
 - Maintained by Kody.
-- Built-in authentication and increased security.
-- Built-in retries.
 - Idiomatic for each language.
 - Quicker development.
 - Backwards compatibility with new versions.
@@ -42,17 +40,17 @@ Add the following to your `composer.json`:
 ```json
 {
   "require": {
-    "kody/kody-php8-grpc-client": "v1.6.10"
+    "kody/kody-php8-grpc-client": "v1.8.24"
   },
   "repositories": [
     {
       "type": "package",
       "package": {
         "name": "kody/kody-php8-grpc-client",
-        "version": "v1.6.3",
+        "version": "v1.8.24",
         "dist": {
           "type": "zip",
-          "url": "https://github.com/KodyPay/kody-clientsdk-php/releases/download/v1.6.10/kody-php8-grpc-package.zip"
+          "url": "https://github.com/KodyPay/kody-clientsdk-php/releases/download/v1.8.24/kody-php8-grpc-package.zip"
         }
       }
     }
@@ -119,8 +117,17 @@ These credentials will be provided to you during the integration onboarding proc
 
 ### Host names
 
-- Development and test: `https://grpc-staging.kodypay.com`
-- Live: `https://grpc.kodypay.com`
+Pass the host name without `https://`, with port 443.
+
+Development and test:
+- Default: `grpc-staging.kodypay.com`
+- Asia: `grpc-staging-ap.kodypay.com`
+- Europe: `grpc-staging-eu.kodypay.com`
+
+Live:
+- Default: `grpc.kodypay.com`
+- Asia: `grpc-ap.kodypay.com`
+- Europe: `grpc-eu.kodypay.com`
 
 ## Documentation
 
@@ -167,7 +174,7 @@ if ($status->code !== \Grpc\STATUS_OK) {
 ```bash
 cd samples/php7
 composer install
-php src/index.php
+php src/get_list_of_terminals.php
 ```
 
 ## Troubleshooting

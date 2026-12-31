@@ -733,12 +733,6 @@
                     <small>Your identifier for the order</small>
                 </div>
 
-                <div class="form-group">
-                    <label for="payer-statement">Payer Statement (optional):</label>
-                    <input type="text" id="payer-statement" name="payer_statement" maxlength="22">
-                    <small>Text to appear on payer's bank statement (max 22 characters)</small>
-                </div>
-
                 <div class="form-actions">
                     <button type="submit" class="pay-button" id="pay-button">Process Payment</button>
                     <button type="button" class="cancel-button" onclick="hidePaymentForm()">Cancel</button>

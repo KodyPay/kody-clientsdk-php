@@ -66,10 +66,6 @@ try {
         $request->setOrderId($input['order_id']);
     }
 
-    if (isset($input['payer_statement']) && $input['payer_statement'] !== '') {
-        $request->setPayerStatement($input['payer_statement']);
-    }
-
     if (isset($input['order_metadata']) && $input['order_metadata'] !== '') {
         $request->setOrderMetadata($input['order_metadata']);
     }
